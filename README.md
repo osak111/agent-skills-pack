@@ -2,7 +2,7 @@
 
 > A pack of battle-tested skills for AI agents — drop-in `SKILL.md` modules that make Claude Code, OpenCode and any skill-aware agent noticeably better at real tasks.
 
-🛒 **Get the full 44-prompt pack → [Gumroad](<GUMROAD_URL>) / [Payhip (USDT)](<PAYHIP_URL>)**
+🛒 **Full 44-prompt pack → [Payhip (USDT)](<PAYHIP_URL>) · [Gumroad](<GUMROAD_URL>)** ｜ 🎁 [Free sample: 3 prompts](samples/free-3-prompts.md)
 
 Each skill is self-contained: a `SKILL.md` instruction file the agent loads on demand, plus optional `scripts/` and `references/`. No runtime, no dependencies beyond Python 3 for the two CLI helpers. MIT licensed.
 
