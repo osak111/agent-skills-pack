@@ -2,7 +2,7 @@
 
 > A pack of battle-tested skills for AI agents — drop-in `SKILL.md` modules that make Claude Code, OpenCode and any skill-aware agent noticeably better at real tasks.
 
-🛒 **Full 44-prompt pack → [Payhip (USDT)](<PAYHIP_URL>) · [Gumroad](<GUMROAD_URL>)** ｜ 🎁 [Free sample: 3 prompts](samples/free-3-prompts.md)
+🛒 **Full 44-prompt pack → [Payhip (USDT)](<PAYHIP_URL>) · [Gumroad](https://bycjl.gumroad.com/l/bkixgt)** ｜ 🎁 [Free sample: 3 prompts](samples/free-3-prompts.md)
 
 Each skill is self-contained: a `SKILL.md` instruction file the agent loads on demand, plus optional `scripts/` and `references/`. No runtime, no dependencies beyond Python 3 for the two CLI helpers. MIT licensed.
 
@@ -128,6 +128,6 @@ Skills in this pack originate from ClawHub and keep their authors' credit above;
 
 ## More from this author
 
-- 🛒 [44-prompt agent pack — Gumroad](<GUMROAD_URL>) · [Payhip (pay with USDT)](<PAYHIP_URL>) — the companion product: 44 battle-tested prompts for daily agent work.
+- 🛒 [44-prompt agent pack — Gumroad](https://bycjl.gumroad.com/l/bkixgt) · [Payhip (pay with USDT)](<PAYHIP_URL>) — the companion product: 44 battle-tested prompts for daily agent work.
 - 💌 [Newsletter — <TBD>](https://buttondown.email/tbd) — new skills, prompt drops, and changelogs.
 - 🧰 [More open-source skills → <TBD>](https://github.com/osak111) — watch the org/repo for the next batch (video pipeline, reverse engineering).

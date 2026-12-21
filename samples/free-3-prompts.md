@@ -123,7 +123,7 @@ MESSAGES:
 
 The full pack ships as a copy-paste file, no account, no signup:
 
-**→ AI Agent Prompt Pack — 44 prompts, 6 workflows, zero filler: `<GUMROAD_URL>`**
+**→ AI Agent Prompt Pack — 44 prompts, 6 workflows, zero filler: `https://bycjl.gumroad.com/l/bkixgt`**
 
 Also on Payhip: `<PAYHIP_URL>`
 
